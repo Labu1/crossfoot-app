@@ -1,36 +1,34 @@
 # Crossfoot
 
-Excel ve PowerPoint için finansal model eklentisi: formül izleme, model ve sunum denetimi, 102 şablon, Excel–PowerPoint bağlantısı. Mac ve Windows.
+[Türkçe](README.tr.md)
 
-*English below.*
+A financial modeling add-in for Excel and PowerPoint: formula tracing, model and deck checks, 102 templates and live links from Excel to PowerPoint. For Mac and Windows.
 
-## İndir
+## Download
 
 - **Mac:** [Crossfoot-Mac.zip](https://github.com/Labu1/crossfoot-app/raw/main/Crossfoot-Mac.zip)
 - **Windows:** [Crossfoot-Windows.exe](https://github.com/Labu1/crossfoot-app/raw/main/Crossfoot-Windows.exe)
 
 ### Mac
 
-1. Zip'i açın, **Crossfoot**'u Uygulamalar klasörüne sürükleyin ve oradan açın.
-2. Mac engellerse Sistem Ayarları > Gizlilik ve Güvenlik > **Yine de Aç**.
-3. **Kur**'a basın. Mac parolanızı ve Excel klasörüne erişim iznini ister.
-4. Excel'i ve PowerPoint'i kapatıp yeniden açın.
+1. Open the zip, drag **Crossfoot** to Applications and open it from there.
+2. If the Mac blocks it, go to System Settings > Privacy & Security > **Open Anyway**.
+3. Press **Set up**. The Mac asks for your password and for access to the Excel folder.
+4. Quit and reopen Excel and PowerPoint.
 
 ### Windows
 
-1. Dosyayı açın. Windows uyarırsa **Ek bilgi > Yine de çalıştır**.
-2. Sertifika sorusuna **Evet** deyin.
-3. Excel'i ve PowerPoint'i kapatıp yeniden açın.
+1. Open the file. If Windows warns you, choose **More info > Run anyway**.
+2. Answer **Yes** to the certificate question.
+3. Quit and reopen Excel and PowerPoint.
 
-Uygulama menü çubuğunda (Windows'ta bildirim alanında) çalışır ve kendini günceller. Modelleriniz ve sunumlarınız bilgisayarınızdan çıkmaz. Kaldırmak için menüsünden **Crossfoot'u kaldır**'ı seçin.
+## Good to know
 
-Gereken: macOS 12 ve üzeri ya da Windows 10 ve üzeri, Microsoft 365 ya da Office 2021 ve üzeri.
+- The app runs in the menu bar on Mac and in the notification area on Windows.
+- It checks for updates every four hours and installs them by itself.
+- Your models and decks stay on your computer. The optional AI features send text only when you press the button, using your own key.
+- To remove it, choose **Uninstall Crossfoot** from its menu.
 
-## Download
+## Requirements
 
-- **Mac:** [Crossfoot-Mac.zip](https://github.com/Labu1/crossfoot-app/raw/main/Crossfoot-Mac.zip). Open the zip, drag **Crossfoot** to Applications and open it from there. If the Mac blocks it, go to System Settings > Privacy & Security > **Open Anyway**. Press **Set up**.
-- **Windows:** [Crossfoot-Windows.exe](https://github.com/Labu1/crossfoot-app/raw/main/Crossfoot-Windows.exe). If Windows warns you, choose **More info > Run anyway**. Answer **Yes** to the certificate question.
-
-Then quit and reopen Excel and PowerPoint. The app runs in the menu bar (notification area on Windows) and updates itself. Your models and decks stay on your computer. To remove it, choose **Uninstall Crossfoot** from its menu.
-
-Needs macOS 12 or Windows 10 or later, and Microsoft 365 or Office 2021 or later.
+macOS 12 or Windows 10 or later, and Microsoft 365 or Office 2021 or later. The PowerPoint tools need PowerPoint for Mac 16.96 or Windows version 2504, or later.
