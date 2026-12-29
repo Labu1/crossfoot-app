@@ -26,7 +26,7 @@ A financial modeling add-in for Excel and PowerPoint: formula tracing, model and
 
 - The app runs in the menu bar on Mac and in the notification area on Windows.
 - It checks for updates every four hours and installs them by itself.
-- Your models and decks stay on your computer. The optional AI features send text only when you press the button, using your own key.
+- Your models and decks stay on your computer. The optional AI features send data only when you press the button, using your own key.
 - To remove it, choose **Uninstall Crossfoot** from its menu.
 
 ## Requirements
